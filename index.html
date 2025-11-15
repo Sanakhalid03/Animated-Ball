@@ -3,11 +3,299 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Animated Ball</title>
+    <title>UniPrep - University Interview Practice Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div id="ball"></div>
-    <div id="basket"></div>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>UniPrep</h1>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="ai-practice.html" class="nav-link">AI Practice</a>
+                    <a href="questions.html" class="nav-link">Questions</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="ai-practice.html" class="mobile-nav-link">AI Practice</a>
+        <a href="questions.html" class="mobile-nav-link">Questions</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-in">Master Your University Interview</h1>
+                <p class="hero-subtitle animate-fade-in-delay">Practice with AI-powered interview simulations tailored to top UK and European universities.</p>
+                <p class="hero-subtitle animate-fade-in-delay">Get instant feedback, access real interview questions, and boost your confidence 24/7.</p>
+                <a href="ai-practice.html" class="btn btn-primary animate-fade-in-delay-2">Start Practice</a>
+            </div>
+            <div class="hero-animation">
+                <div class="floating-card card-1"></div>
+                <div class="floating-card card-2"></div>
+                <div class="floating-card card-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="introduction">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-logo">
+                    <div class="logo-circle">
+                        <h2>UniPrep</h2>
+                    </div>
+                </div>
+                <div class="intro-content">
+                    <h2>Your Gateway to University Success</h2>
+                    <p>UniPrep is the ultimate platform for aspiring university students preparing for their interviews. We provide access to authentic interview questions from 100 prestigious universities across the UK and Europe, combined with cutting-edge AI technology that simulates real interview scenarios.</p>
+                    <p>Our platform offers personalized practice sessions, instant feedback, and comprehensive question banks organized by university and degree program. Whether you're applying to Oxford, Cambridge, or any other top institution, UniPrep gives you the competitive edge you need to succeed.</p>
+                    <p>With 24/7 availability and an intuitive interface, you can practice anytime, anywhere, and track your progress as you prepare for the most important interview of your life.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Universities Section -->
+    <section class="universities">
+        <div class="container">
+            <h2 class="section-title">Trusted by Students Applying to 100+ Universities</h2>
+            <p class="section-subtitle">Practice with questions from top UK and European institutions</p>
+            
+            <div class="universities-tabs">
+                <button class="tab-btn active" data-tab="uk">UK Universities (50)</button>
+                <button class="tab-btn" data-tab="europe">European Universities (50)</button>
+            </div>
+
+            <div class="universities-content">
+                <div class="universities-grid active" id="uk-universities">
+                    <div class="university-card">University of Oxford</div>
+                    <div class="university-card">University of Cambridge</div>
+                    <div class="university-card">Imperial College London</div>
+                    <div class="university-card">London School of Economics</div>
+                    <div class="university-card">University College London</div>
+                    <div class="university-card">University of Edinburgh</div>
+                    <div class="university-card">King's College London</div>
+                    <div class="university-card">University of Manchester</div>
+                    <div class="university-card">University of Warwick</div>
+                    <div class="university-card">University of Bristol</div>
+                    <div class="university-card">University of Glasgow</div>
+                    <div class="university-card">Durham University</div>
+                    <div class="university-card">University of Birmingham</div>
+                    <div class="university-card">University of Southampton</div>
+                    <div class="university-card">University of Leeds</div>
+                    <div class="university-card">University of Sheffield</div>
+                    <div class="university-card">University of Nottingham</div>
+                    <div class="university-card">Queen Mary University</div>
+                    <div class="university-card">University of Exeter</div>
+                    <div class="university-card">University of York</div>
+                    <div class="university-card">Lancaster University</div>
+                    <div class="university-card">University of Bath</div>
+                    <div class="university-card">University of St Andrews</div>
+                    <div class="university-card">University of Sussex</div>
+                    <div class="university-card">University of Surrey</div>
+                    <div class="university-card">Royal Holloway</div>
+                    <div class="university-card">University of Leicester</div>
+                    <div class="university-card">Cardiff University</div>
+                    <div class="university-card">University of Liverpool</div>
+                    <div class="university-card">University of Reading</div>
+                    <div class="university-card">University of Aberdeen</div>
+                    <div class="university-card">Newcastle University</div>
+                    <div class="university-card">Queen's University Belfast</div>
+                    <div class="university-card">University of East Anglia</div>
+                    <div class="university-card">Loughborough University</div>
+                    <div class="university-card">University of Dundee</div>
+                    <div class="university-card">Heriot-Watt University</div>
+                    <div class="university-card">City University London</div>
+                    <div class="university-card">Brunel University</div>
+                    <div class="university-card">Aston University</div>
+                    <div class="university-card">University of Kent</div>
+                    <div class="university-card">Oxford Brookes University</div>
+                    <div class="university-card">Swansea University</div>
+                    <div class="university-card">University of Stirling</div>
+                    <div class="university-card">Keele University</div>
+                    <div class="university-card">University of Essex</div>
+                    <div class="university-card">Goldsmiths University</div>
+                    <div class="university-card">Coventry University</div>
+                    <div class="university-card">University of Portsmouth</div>
+                    <div class="university-card">Northumbria University</div>
+                </div>
+
+                <div class="universities-grid" id="europe-universities">
+                    <div class="university-card">ETH Zurich</div>
+                    <div class="university-card">University of Amsterdam</div>
+                    <div class="university-card">Sorbonne University</div>
+                    <div class="university-card">Technical University Munich</div>
+                    <div class="university-card">Heidelberg University</div>
+                    <div class="university-card">KU Leuven</div>
+                    <div class="university-card">University of Copenhagen</div>
+                    <div class="university-card">Leiden University</div>
+                    <div class="university-card">University of Vienna</div>
+                    <div class="university-card">Stockholm University</div>
+                    <div class="university-card">University of Oslo</div>
+                    <div class="university-card">Trinity College Dublin</div>
+                    <div class="university-card">University of Helsinki</div>
+                    <div class="university-card">Humboldt University Berlin</div>
+                    <div class="university-card">University of Barcelona</div>
+                    <div class="university-card">Sapienza University Rome</div>
+                    <div class="university-card">University of Bologna</div>
+                    <div class="university-card">Utrecht University</div>
+                    <div class="university-card">Lund University</div>
+                    <div class="university-card">University of Zurich</div>
+                    <div class="university-card">Free University Berlin</div>
+                    <div class="university-card">University of Groningen</div>
+                    <div class="university-card">Erasmus University</div>
+                    <div class="university-card">University of Gothenburg</div>
+                    <div class="university-card">Ghent University</div>
+                    <div class="university-card">Aarhus University</div>
+                    <div class="university-card">University of Bern</div>
+                    <div class="university-card">University of Geneva</div>
+                    <div class="university-card">Complutense University Madrid</div>
+                    <div class="university-card">University of Milan</div>
+                    <div class="university-card">University of Padua</div>
+                    <div class="university-card">Autonomous University Barcelona</div>
+                    <div class="university-card">University of Lisbon</div>
+                    <div class="university-card">Charles University Prague</div>
+                    <div class="university-card">University of Warsaw</div>
+                    <div class="university-card">Jagiellonian University</div>
+                    <div class="university-card">University of Athens</div>
+                    <div class="university-card">Lomonosov Moscow State</div>
+                    <div class="university-card">University of Freiburg</div>
+                    <div class="university-card">University of Bonn</div>
+                    <div class="university-card">University of Tübingen</div>
+                    <div class="university-card">University of Göttingen</div>
+                    <div class="university-card">University of Cologne</div>
+                    <div class="university-card">University of Frankfurt</div>
+                    <div class="university-card">University of Münster</div>
+                    <div class="university-card">University of Würzburg</div>
+                    <div class="university-card">University of Erlangen</div>
+                    <div class="university-card">University of Lausanne</div>
+                    <div class="university-card">University of Basel</div>
+                    <div class="university-card">Maastricht University</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">50,000+</div>
+                    <div class="stat-label">Interviews Conducted</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Universities Included</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Availability</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">94%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose UniPrep?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Authentic Questions</h3>
+                    <p>Access to real interview questions from 100+ universities, organized by institution and degree program.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Practice</h3>
+                    <p>Practice with our advanced AI that simulates real interview scenarios and provides instant feedback.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Access</h3>
+                    <p>No waiting, no scheduling. Start practicing immediately whenever you're ready, 24/7.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Personalized Experience</h3>
+                    <p>Tailored practice sessions based on your target university and degree program.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Track Progress</h3>
+                    <p>Monitor your improvement with detailed analytics and performance insights.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✅</div>
+                    <h3>Proven Results</h3>
+                    <p>94% of our users report increased confidence and better interview performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="ai-practice.html">AI Practice</a></li>
+                        <li><a href="questions.html">Questions</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Email: info@uniprep.com</li>
+                        <li>Phone: +44 20 1234 5678</li>
+                        <li>Address: London, UK</li>
+                        <li>Support: support@uniprep.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#linkedin">LinkedIn</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#youtube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 UniPrep. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

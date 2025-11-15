@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Questions - UniPrep</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>UniPrep</h1>
+                </div>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="ai-practice.html" class="nav-link">AI Practice</a>
+                    <a href="questions.html" class="nav-link active">Questions</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="ai-practice.html" class="mobile-nav-link">AI Practice</a>
+        <a href="questions.html" class="mobile-nav-link">Questions</a>
+    </div>
+
+    <!-- Questions Section -->
+    <section class="questions-section">
+        <div class="container">
+            <div class="questions-header">
+                <h1>University Interview Questions</h1>
+                <p>Browse authentic interview questions from top universities</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-card">
+                <h2>Filter Questions</h2>
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="filterUniversity">University</label>
+                        <select id="filterUniversity" class="filter-select">
+                            <option value="">All Universities</option>
+                            <optgroup label="UK Universities">
+                                <option value="Oxford">University of Oxford</option>
+                                <option value="Cambridge">University of Cambridge</option>
+                                <option value="Imperial">Imperial College London</option>
+                                <option value="LSE">London School of Economics</option>
+                                <option value="UCL">University College London</option>
+                                <option value="Edinburgh">University of Edinburgh</option>
+                                <option value="Kings">King's College London</option>
+                                <option value="Manchester">University of Manchester</option>
+                                <option value="Warwick">University of Warwick</option>
+                                <option value="Bristol">University of Bristol</option>
+                            </optgroup>
+                            <optgroup label="European Universities">
+                                <option value="ETH Zurich">ETH Zurich</option>
+                                <option value="Amsterdam">University of Amsterdam</option>
+                                <option value="Sorbonne">Sorbonne University</option>
+                                <option value="TU Munich">Technical University Munich</option>
+                                <option value="Heidelberg">Heidelberg University</option>
+                                <option value="KU Leuven">KU Leuven</option>
+                                <option value="Copenhagen">University of Copenhagen</option>
+                                <option value="Leiden">Leiden University</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filterDegree">Degree Program</label>
+                        <select id="filterDegree" class="filter-select">
+                            <option value="">All Degrees</option>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="Medicine">Medicine</option>
+                            <option value="Law">Law</option>
+                            <option value="Engineering">Engineering</option>
+                            <option value="Business">Business & Management</option>
+                            <option value="Economics">Economics</option>
+                            <option value="Mathematics">Mathematics</option>
+                            <option value="Physics">Physics</option>
+                            <option value="Chemistry">Chemistry</option>
+                            <option value="Biology">Biology</option>
+                            <option value="Psychology">Psychology</option>
+                            <option value="History">History</option>
+                            <option value="English">English Literature</option>
+                            <option value="Philosophy">Philosophy</option>
+                            <option value="Politics">Politics</option>
+                            <option value="Architecture">Architecture</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="filterDifficulty">Difficulty</label>
+                        <select id="filterDifficulty" class="filter-select">
+                            <option value="">All Levels</option>
+                            <option value="Easy">Easy</option>
+                            <option value="Medium">Medium</option>
+                            <option value="Hard">Hard</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-actions">
+                        <button class="btn btn-primary" id="applyFilters">Apply Filters</button>
+                        <button class="btn btn-outline" id="resetFilters">Reset</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Results Summary -->
+            <div class="results-summary">
+                <p>Showing <span id="resultsCount">0</span> questions</p>
+                <div class="sort-options">
+                    <label for="sortBy">Sort by:</label>
+                    <select id="sortBy">
+                        <option value="recent">Most Recent</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="difficulty">Difficulty</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Questions List -->
+            <div class="questions-list" id="questionsList">
+                <!-- Questions will be dynamically loaded here -->
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination" id="pagination">
+                <button class="pagination-btn" id="prevPage" disabled>Previous</button>
+                <div class="pagination-numbers" id="paginationNumbers"></div>
+                <button class="pagination-btn" id="nextPage">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="ai-practice.html">AI Practice</a></li>
+                        <li><a href="questions.html">Questions</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>Email: info@uniprep.com</li>
+                        <li>Phone: +44 20 1234 5678</li>
+                        <li>Address: London, UK</li>
+                        <li>Support: support@uniprep.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li><a href="#facebook">Facebook</a></li>
+                        <li><a href="#twitter">Twitter</a></li>
+                        <li><a href="#linkedin">LinkedIn</a></li>
+                        <li><a href="#instagram">Instagram</a></li>
+                        <li><a href="#youtube">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 UniPrep. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="questions.js"></script>
+</body>
+</html>
